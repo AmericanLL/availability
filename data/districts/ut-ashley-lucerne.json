@@ -3,9 +3,8 @@
   "state": "UT",
   "permit": "Ashley",
   "district": "Lucerne",
-  "last_updated": "2026-12-02T10:12:01",
+  "last_updated": "2026-12-03T10:19:19",
   "dates": [
-    "Dec 2",
     "Dec 3",
     "Dec 4",
     "Dec 5",
@@ -64,10 +63,10 @@
     "Jan 27",
     "Jan 28",
     "Jan 29",
-    "Jan 30"
+    "Jan 30",
+    "Jan 31"
   ],
   "days_of_week": [
-    "Wed",
     "Thu",
     "Fri",
     "Sat",
@@ -126,7 +125,8 @@
     "Wed",
     "Thu",
     "Fri",
-    "Sat"
+    "Sat",
+    "Sun"
   ],
   "facilities": [
     {
@@ -138,15 +138,6 @@
       "name": "Lucerne",
       "booking_url": "https://www.recreation.gov/camping/campgrounds/231907",
       "calendar": [
-        {
-          "date": "Dec 2",
-          "available": 0,
-          "reserved": 0,
-          "first_come": 24,
-          "not_reservable": 0,
-          "closed": 96,
-          "unavailable": 0
-        },
         {
           "date": "Dec 3",
           "available": 0,
@@ -176,9 +167,9 @@
         },
         {
           "date": "Dec 6",
-          "available": 19,
+          "available": 0,
           "reserved": 0,
-          "first_come": 5,
+          "first_come": 24,
           "not_reservable": 0,
           "closed": 96,
           "unavailable": 0
@@ -671,6 +662,15 @@
         },
         {
           "date": "Jan 30",
+          "available": 19,
+          "reserved": 0,
+          "first_come": 5,
+          "not_reservable": 0,
+          "closed": 96,
+          "unavailable": 0
+        },
+        {
+          "date": "Jan 31",
           "available": 19,
           "reserved": 0,
           "first_come": 5,
@@ -5083,15 +5083,15 @@
               "is_available": false
             },
             {
-              "code": "FF",
-              "label": "First Come / First Served",
-              "group": "first_come",
-              "is_available": false
-            },
-            {
               "code": "R",
               "label": "Reserved",
               "group": "reserved",
+              "is_available": false
+            },
+            {
+              "code": "FF",
+              "label": "First Come / First Served",
+              "group": "first_come",
               "is_available": false
             },
             {
